@@ -1,0 +1,114 @@
+body {
+    min-height: 100vh;
+    background-color: #1a1a1a;
+    background-image: url("/spartak.png");
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: 220px;
+    font-family: Verdana, Geneva, sans-serif;
+}
+
+#root {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 15px;
+}
+
+h1 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    --bs-btn-bg: #E30613;
+    --bs-btn-border-color: #E30613;
+    --bs-btn-hover-bg: #000000;
+    --bs-btn-hover-border-color: #ffffff;
+    --bs-btn-active-bg: #000000;
+    --bs-btn-active-border-color: #ffffff;
+    --bs-btn-disabled-bg: #E30613;
+    --bs-btn-disabled-border-color: #E30613;
+}
+
+.btn-outline-light.active {
+    background-color: #E30613;
+    border-color: #E30613;
+    color: #ffffff;
+}
+
+.card .btn-primary {
+    --bs-btn-bg: #000000;
+    --bs-btn-border-color: #000000;
+    --bs-btn-hover-bg: #ffffff;
+    --bs-btn-hover-border-color: #ffffff;
+    --bs-btn-hover-color: #E30613;
+}
+
+.card {
+    background-color: #E30613;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    background-color: #ffffff;
+    height: 260px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.card-img-side {
+    background-color: #ffffff;
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.credits {
+    width: 100%;
+    margin-top: 30px;
+    color: #9a9a9a;
+    font-size: 0.75rem;
+}
+
+.roster-heading, .player-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.roster-heading {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.roster-heading h1 {
+    margin: 0;
+}
+
+.player-filter, .player-form-page, [role="status"] {
+    color: #ffffff;
+}
+
+#player-positions .btn-group {
+    flex-wrap: wrap;
+}
+
+#cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    gap: 16px;
+}
+
+.player-details, .player-form-page {
+    max-width: 650px;
+}
+
+[role="status"]:empty {
+    display: none;
+}
